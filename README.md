@@ -33,7 +33,7 @@ A different photo, GIF or video behind each home screen page, including on Samsu
 
 - **[Audio to YouTube MP4](https://github.com/Dathaze20/AUDIO-TO-YOUTUBE-MP4)**: turns audio and cover art into a YouTube-ready video entirely in the browser. [Try it](https://dathaze20.github.io/AUDIO-TO-YOUTUBE-MP4/)
 - **[Forge](https://github.com/Dathaze20/Forge)**: a mobile-first AI drafting tool that turns research notes into structured long-form article drafts. [Try it](https://dathaze20.github.io/Forge/)
-- **[Pong](https://github.com/Dathaze20/Pong-Game-)**: an arcade Pong web app with four game modes, local multiplayer, computer opponents and mobile controls.
+- **[Pong](https://github.com/Dathaze20/Pong-Game-)**: an arcade Pong web app with four game modes, local multiplayer, computer opponents and mobile controls. [Try it](https://dathaze20.github.io/Pong-Game-/)
 - **[TMDB Movie Recommender](https://github.com/Dathaze20/TMDB-Movie-Recommender)**: a Python and Kivy movie discovery app with watchlists, trailers and Android packaging.
 
 ---
