@@ -7,7 +7,7 @@ if (-not $Date) { $tz = try { [TimeZoneInfo]::FindSystemTimeZoneById('America/Ne
 . (Join-Path $PSScriptRoot 'theme.ps1'); $T = $Theme
 . (Join-Path $PSScriptRoot 'figure.ps1')
 $rng = New-Object System.Random 2027
-$W = 1000; $H = 300; $colW = 20; $fs = 15; $L = 7   # loop seconds
+$W = 1000; $H = 300; $colW = 30; $fs = 15; $L = 7   # loop seconds
 $glyphs = ('0123456789ABCDEF' + [string]::Join('', (0x30A2..0x30F3 | ForEach-Object { [char]$_ }))).ToCharArray()
 $rainColors = @($T.Cyan, $T.Cyan, $T.Purple, $T.Red)
 $ox = 214; $oy = 152          # orb centre
@@ -72,7 +72,7 @@ $sb = New-Object System.Text.StringBuilder
   <linearGradient id="maskG" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#c3c9dc"/></linearGradient>
   <radialGradient id="figAura"><stop offset="0" stop-color="$($T.Purple)" stop-opacity=".55"/><stop offset="1" stop-color="$($T.Purple)" stop-opacity="0"/></radialGradient>  <pattern id="scan" width="4" height="4" patternUnits="userSpaceOnUse"><rect width="4" height="1" fill="#ffffff" opacity=".035"/></pattern>
   <filter id="glow" x="-20%" y="-60%" width="140%" height="220%"><feGaussianBlur stdDeviation="4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
-  <filter id="bigglow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="7" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  <filter id="bigglow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
   <clipPath id="brandclip"><text class="brand" x="500" y="92" text-anchor="middle">$($T.Brand)</text></clipPath>
   <clipPath id="nameclip"><rect class="reveal" x="250" y="100" width="560" height="120"/></clipPath>
 </defs>
@@ -80,7 +80,7 @@ $sb = New-Object System.Text.StringBuilder
 <g class="rain m" opacity=".5">
 "@)
 for ($c = 0; $c -lt $W / $colW; $c++) {
-  $len = $rng.Next(8, 20); $dur = [math]::Round(3 + $rng.NextDouble() * 6, 2); $delay = [math]::Round(-$rng.NextDouble() * $dur, 2)
+  $len = $rng.Next(6, 13); $dur = [math]::Round(3 + $rng.NextDouble() * 6, 2); $delay = [math]::Round(-$rng.NextDouble() * $dur, 2)
   $x = $c * $colW + 4; $color = $rainColors[$rng.Next($rainColors.Count)]
   [void]$sb.Append("<g class=`"col`" style=`"animation-duration:${dur}s;animation-delay:${delay}s`">")
   for ($i = 0; $i -lt $len; $i++) {
@@ -109,7 +109,7 @@ $(Get-FigureSvg $T $L)
 <g mask="url(#beamMask)" filter="url(#bigglow)"><rect class="beam" x="$ox" y="$($oy-14)" width="665" height="28" rx="14" fill="url(#beamG)"/></g>
 <!-- name, revealed by the beam -->
 <g class="namegrp" clip-path="url(#nameclip)">
-  <g filter="url(#glow)">
+  <g>
     <text class="name g1" x="$nx" y="$($oy+20)" text-anchor="middle">$($T.Name)</text>
     <text class="name g2" x="$nx" y="$($oy+20)" text-anchor="middle">$($T.Name)</text>
     <text class="name" x="$nx" y="$($oy+20)" text-anchor="middle" fill="$($T.Text)">$($T.Name)</text>

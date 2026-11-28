@@ -30,7 +30,7 @@ function Get-LsdSvg([double]$ox, [double]$oy, [double]$b, $T) {
   $labels = @{ N1 = 'NH'; N6 = 'N'; Na = 'N'; O = 'O' }
   $f = { param($v) [math]::Round($v, 1) }
   $sb = New-Object System.Text.StringBuilder
-  [void]$sb.Append('<g class="lsd" stroke="url(#lsdG)" stroke-width="2" stroke-linecap="round" fill="none" filter="url(#lsdglow)">')
+  [void]$sb.Append('<g class="lsd" stroke="url(#lsdG)" stroke-width="2" stroke-linecap="round" fill="none">')
   foreach ($bd in $bonds) {
     $p1 = $Pts[$bd[0]]; $p2 = $Pts[$bd[1]]
     $x1 = $p1[0]; $y1 = $p1[1]; $x2 = $p2[0]; $y2 = $p2[1]

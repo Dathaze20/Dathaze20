@@ -85,7 +85,7 @@ function Get-Leaflet([double]$L, [double]$Wd) {
   'M0,0 L' + (($right + @("0,$(-$L)") + $left) -join ' L') + ' Z'
 }
 $leaflets = @(@(-128,26), @(128,26), @(-98,54), @(98,54), @(-64,88), @(64,88), @(-32,114), @(32,114), @(0,132))
-[void]$sb.AppendLine("<g class=`"sway`"><g transform=`"translate($cx,$cy)`" filter=`"url(#leafglow)`">")
+[void]$sb.AppendLine("<g><g transform=`"translate($cx,$cy)`">")
 [void]$sb.AppendLine("<path d=`"M0 0 Q 3 26 -2 46`" stroke=`"#1c9e57`" stroke-width=`"5`" fill=`"none`" stroke-linecap=`"round`"/>")
 foreach ($lf in $leaflets) {
   $a = $lf[0]; $L = $lf[1]; $wd = [math]::Round($L * 0.13, 1)

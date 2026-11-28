@@ -27,7 +27,7 @@ for ($c = 0; $c -lt $cols; $c++) { $col = $levels[$c]; for ($r = 0; $r -lt $col.
 $pts = @(); for ($c = 0; $c -lt $cols; $c++) { $x = 14 + $c * $s + 6.5; $top = 20.5; $bot = 20.5 + ($rows-1)*$s; if ($c % 2 -eq 0) { $pts += "$x,$top"; $pts += "$x,$bot" } else { $pts += "$x,$bot"; $pts += "$x,$top" } }
 $path = 'M' + ($pts -join ' L')
 $segColors = $T.Red, $T.Red, '#e83a8c', '#d046c0', $T.Purple, $T.Purple
-[void]$sb.Append("<g filter=`"url(#glow)`">")
+[void]$sb.Append("<g>")
 for ($k = $segColors.Count - 1; $k -ge 0; $k--) {
   $size = 13 - $k
   [void]$sb.Append("<rect x=`"$(-$size/2)`" y=`"$(-$size/2)`" width=`"$size`" height=`"$size`" rx=`"4`" fill=`"$($segColors[$k])`"><animateMotion dur=`"${dur}s`" repeatCount=`"indefinite`" begin=`"$(-1.2+0.2*$k)s`" path=`"$path`"/></rect>")
