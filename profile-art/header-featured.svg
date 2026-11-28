@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="620" height="74" viewBox="0 0 620 74" role="img" aria-label="Featured projects">
+<style>
+  .t { font-family: 'Segoe UI','Inter','Helvetica Neue',Arial,sans-serif; font-weight: 800; font-size: 38px; letter-spacing: 1px; }
+  .n { font-family: 'Cascadia Mono',Consolas,'Courier New',monospace; font-size: 17px; fill: #00e5ff; letter-spacing: 2px; }
+  .sweep { animation: sweep 6s ease-in-out infinite; animation-delay: 0s; } @keyframes sweep { 0%,55% { transform: translateX(-200px); } 100% { transform: translateX(700px); } }
+</style>
+<defs>
+  <linearGradient id="neon" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#ff2d55"/><stop offset=".45" stop-color="#b967ff"/><stop offset="1" stop-color="#00e5ff"/></linearGradient>
+  <linearGradient id="fadeline" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#ff2d55"/><stop offset=".5" stop-color="#b967ff" stop-opacity=".7"/><stop offset="1" stop-color="#00e5ff" stop-opacity="0"/></linearGradient>
+  <linearGradient id="sheen" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".5"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+  <clipPath id="c"><text class="t" x="78" y="47">Featured projects</text></clipPath>
+</defs>
+<rect width="620" height="74" rx="12" fill="#05060b"/>
+<text class="n" x="20" y="45">01/</text>
+<text class="t" x="78" y="47" fill="url(#neon)">Featured projects</text>
+<g clip-path="url(#c)"><rect class="sweep" x="0" y="0" width="120" height="74" fill="url(#sheen)"/></g>
+<rect x="20" y="62" width="520" height="2" rx="1" fill="url(#fadeline)"/>
+</svg>
