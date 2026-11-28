@@ -1,3 +1,9 @@
+<p align="center">
+  <img src="profile-art/matrix-banner.svg" width="100%" alt="Abel Arroyo, Golden Gems. Android developer, writer, gamer.">
+</p>
+<p align="center">
+  <img src="profile-art/terminal-typing.svg" width="100%" alt="Terminal: neofetch for Abel at GoldenGems. Android developer working from a Galaxy A17; apps PocketPad, My Music, Page Wallpaper; Claude Code and ChatGPT; writer of Golden Gems.">
+</p>
 # Abel Arroyo
 
 ### Android developer and writer
@@ -10,7 +16,7 @@ I am also the writer behind **[Golden Gems](https://medium.com/@dathaze20)** on 
 
 ---
 
-## Featured projects
+<h2><img src="profile-art/header-featured.svg" alt="Featured projects"></h2>
 
 ### [My Music](https://github.com/Dathaze20/Music-Player-Tagger)
 A local-first Android music player that helps keep a messy library in order. It uses MusicBrainz and optional Gemini to help identify and correct missing artist, album, year and genre, writes the corrected tags back into the files, and plays everything with lyrics, playlists and background playback. Built for my own collection of more than 15,000 songs and used on it every day.
@@ -18,7 +24,7 @@ A local-first Android music player that helps keep a messy library in order. It 
 [Download](https://github.com/Dathaze20/Music-Player-Tagger/releases/latest) · [Case study](https://github.com/Dathaze20/Music-Player-Tagger/blob/main/CASE_STUDY.md)
 
 ### [PocketPad](https://github.com/Dathaze20/PocketPad)
-Turns an Android phone into a real Bluetooth HID game controller. The TV or computer pairs with it like a store-bought gamepad, with nothing to install on the receiving device. Includes several controller layouts, movable buttons and USB controller passthrough. Confirmed on a Samsung TV; other hosts are still being tested.
+Turns an Android phone into a real Bluetooth HID game controller. The TV or computer pairs with it like a store-bought gamepad, with nothing to install on the receiving device. Includes several controller layouts, movable buttons, a PC Keys mode and USB controller passthrough. Confirmed on a Samsung TV and on Windows 10; other hosts are still being tested.
 
 [Download](https://github.com/Dathaze20/PocketPad/releases/latest) · [Case study](https://github.com/Dathaze20/PocketPad/blob/main/CASE_STUDY.md)
 
@@ -29,7 +35,7 @@ A different photo, GIF or video behind each home screen page, including on Samsu
 
 ---
 
-## More projects
+<h2><img src="profile-art/header-more.svg" alt="More projects"></h2>
 
 - **[Audio to YouTube MP4](https://github.com/Dathaze20/AUDIO-TO-YOUTUBE-MP4)**: turns audio and cover art into a YouTube-ready video entirely in the browser. [Try it](https://dathaze20.github.io/AUDIO-TO-YOUTUBE-MP4/)
 - **[Grocery Pricer](https://github.com/Dathaze20/grocery-pricer)**: an installable web app that reads a photographed wholesale receipt and answers what anything costs. [Try it](https://dathaze20.github.io/grocery-pricer/)
@@ -39,13 +45,40 @@ A different photo, GIF or video behind each home screen page, including on Samsu
 
 ---
 
-## How I work
+<h2><img src="profile-art/header-writing.svg" alt="Latest from Golden Gems"></h2>
+
+<!-- MEDIUM:START -->
+<table>
+<tr>
+<td width="50%" valign="top"><a href="https://medium.com/@dathaze20/pieter-levels-how-one-man-with-no-employees-turns-attention-into-millions-2c4d8f583069"><img src="profile-art/medium/1.png" alt="PIETER LEVELS: How One Man With No Employees Turns Attention Into Millions" width="100%"></a><br><a href="https://medium.com/@dathaze20/pieter-levels-how-one-man-with-no-employees-turns-attention-into-millions-2c4d8f583069"><b>PIETER LEVELS: How One Man With No Employees Turns Attention Into Millions</b></a><br><sub>Nov 27, 2026</sub></td>
+<td width="50%" valign="top"><a href="https://medium.com/@dathaze20/thanksgiving-2026-the-true-story-behind-the-holiday-and-the-100th-macys-parade-8d07c055bbe6"><img src="profile-art/medium/2.png" alt="THANKSGIVING 2026: The True Story Behind the Holiday and the 100th Macy&apos;s Parade" width="100%"></a><br><a href="https://medium.com/@dathaze20/thanksgiving-2026-the-true-story-behind-the-holiday-and-the-100th-macys-parade-8d07c055bbe6"><b>THANKSGIVING 2026: The True Story Behind the Holiday and the 100th Macy&apos;s Parade</b></a><br><sub>Nov 25, 2026</sub></td>
+</tr>
+<tr>
+<td width="50%" valign="top"><a href="https://medium.com/@dathaze20/tartaria-the-viral-theory-that-says-a-lost-empire-built-new-york-831e2d286a0b"><img src="profile-art/medium/3.png" alt="TARTARIA: The Viral Theory That Says a Lost Empire Built New York" width="100%"></a><br><a href="https://medium.com/@dathaze20/tartaria-the-viral-theory-that-says-a-lost-empire-built-new-york-831e2d286a0b"><b>TARTARIA: The Viral Theory That Says a Lost Empire Built New York</b></a><br><sub>Nov 24, 2026</sub></td>
+<td width="50%" valign="top"><a href="https://medium.com/@dathaze20/andrej-karpathy-the-openai-cofounder-who-stopped-typing-code-and-now-directs-claude-766752a2ff81"><img src="profile-art/medium/4.png" alt="ANDREJ KARPATHY: The OpenAI Cofounder Who Stopped Typing Code and Now Directs Claude" width="100%"></a><br><a href="https://medium.com/@dathaze20/andrej-karpathy-the-openai-cofounder-who-stopped-typing-code-and-now-directs-claude-766752a2ff81"><b>ANDREJ KARPATHY: The OpenAI Cofounder Who Stopped Typing Code and Now Directs Claude</b></a><br><sub>Nov 23, 2026</sub></td>
+</tr>
+<tr>
+<td width="50%" valign="top"><a href="https://medium.com/@dathaze20/the-moon-landing-hoax-how-one-1976-book-turned-doubt-into-a-movement-5d91a1dad5ad"><img src="profile-art/medium/5.png" alt="THE MOON LANDING HOAX: How One 1976 Book Turned Doubt Into a Movement" width="100%"></a><br><a href="https://medium.com/@dathaze20/the-moon-landing-hoax-how-one-1976-book-turned-doubt-into-a-movement-5d91a1dad5ad"><b>THE MOON LANDING HOAX: How One 1976 Book Turned Doubt Into a Movement</b></a><br><sub>Nov 22, 2026</sub></td>
+<td width="50%" valign="top"><a href="https://medium.com/@dathaze20/the-books-of-maccabees-the-original-hanukkah-story-never-mentions-the-oil-that-burned-eight-days-fb3319ac8ee8"><img src="profile-art/medium/6.png" alt="THE BOOKS OF MACCABEES: The Original Hanukkah Story Never Mentions the Oil That Burned Eight Days" width="100%"></a><br><a href="https://medium.com/@dathaze20/the-books-of-maccabees-the-original-hanukkah-story-never-mentions-the-oil-that-burned-eight-days-fb3319ac8ee8"><b>THE BOOKS OF MACCABEES: The Original Hanukkah Story Never Mentions the Oil That Burned Eight Days</b></a><br><sub>Nov 21, 2026</sub></td>
+</tr>
+</table>
+<!-- MEDIUM:END -->
+
+<a href="https://medium.com/@dathaze20">More stories on Medium &#8594;</a>
+
+---
+
+<h2><img src="profile-art/header-how.svg" alt="How I work"></h2>
 
 - **Start from a real problem.** My main projects began as something I needed myself.
 - **Judge results by using them.** Passing tests is necessary but not enough. I have reverted changes that passed their tests and made the app worse to use.
 - **Say what is verified.** Each project states which devices it has been confirmed on and what has not been tested yet.
 - **Ship carefully.** Signed builds, automated tests in CI, and updates that are checked before they install.
 
-## Tools
+<h2><img src="profile-art/header-tools.svg" alt="Tools"></h2>
 
 Kotlin · Java · JavaScript · TypeScript · React · Python · Jetpack Compose · Capacitor · Android APIs (Bluetooth HID, MediaStore, live wallpapers) · GitHub Actions · JUnit · Vitest · REST APIs · AI-assisted development with Claude Code and ChatGPT
+
+<p align="center">
+  <img src="profile-art/snake.svg" width="100%" alt="A neon snake gliding over Abel's GitHub contribution graph">
+</p>
