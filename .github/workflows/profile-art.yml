@@ -1,0 +1,56 @@
+# Refreshes the profile art once a day: banner date, app versions in the terminal,
+# the snake over real contributions, and the latest Golden Gems article cards.
+name: Refresh profile art
+
+on:
+  schedule:
+    - cron: '0 9 * * *'   # every day, 09:00 UTC
+  workflow_dispatch:       # "Run workflow" button for a manual refresh
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-art
+  cancel-in-progress: true
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        shell: pwsh
+        working-directory: profile-art
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Banner (today's date)
+        continue-on-error: true
+        run: ./make-matrix.ps1
+
+      - name: Terminal (latest app versions)
+        continue-on-error: true
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: ./make-terminal.ps1
+
+      - name: Snake (real contribution graph)
+        continue-on-error: true
+        run: ./make-snake.ps1
+
+      - name: Latest Golden Gems articles
+        continue-on-error: true
+        run: |
+          ./make-medium.ps1
+          ./update-readme.ps1
+
+      - name: Commit changes
+        working-directory: .
+        run: |
+          git config user.name  'profile-art bot'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -A README.md profile-art
+          if (git status --porcelain) {
+            git commit -m 'Refresh profile art'
+            git push
+          } else { 'Nothing changed today' }
