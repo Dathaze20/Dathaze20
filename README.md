@@ -15,6 +15,8 @@ I develop and maintain them from my Samsung Galaxy A17. Using Claude Code and Ch
 
 I am also the writer behind **[Golden Gems](https://medium.com/@dathaze20)** on Medium, a publishing brand covering investigative stories, cultural history, biography and technology, along with YouTube and podcast work.
 
+**Find Golden Gems:** [Medium](https://medium.com/@dathaze20) · [Substack (NYC rap)](https://abel883550.substack.com) · [YouTube](https://www.youtube.com/@GoldenGemsChannel) · [Pinterest](https://www.pinterest.com/GoldenGemsChannel/) · [Buy Me a Coffee](https://buymeacoffee.com/dathaze20j)
+
 ---
 
 <h2><img src="profile-art/header-featured.svg" alt="Featured projects"></h2>
