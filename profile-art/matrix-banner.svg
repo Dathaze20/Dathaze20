@@ -194,7 +194,7 @@
   <path d="M18 18 h22 M18 18 v22 M982 18 h-22 M982 18 v22 M18 282 h22 M18 282 v-22 M982 282 h-22 M982 282 v-22" stroke="#00e5ff" stroke-width="2" opacity=".8"/>
   <text x="250" y="34" fill="#00e5ff">SESSION://2027 &#8212; ENCRYPTED</text>
   <circle class="live" cx="770" cy="30" r="4" fill="#ff2d55"/><text x="780" y="34" fill="#ff2d55">LIVE</text>
-  <text x="950" y="34" fill="#f4f7ff" text-anchor="end">SUN 06 DEC 2026</text>
+  <text x="950" y="34" fill="#f4f7ff" text-anchor="end">MON 07 DEC 2026</text>
   <text x="250" y="274" fill="#8b93b5">ANDROID &#183; KOTLIN &#183; COMPOSE</text>
   <text x="950" y="274" fill="#8b93b5" text-anchor="end">HELLO, FRIEND.</text>
 </g>
