@@ -17,6 +17,8 @@ I am also the writer behind **[Golden Gems](https://medium.com/@dathaze20)** on 
 
 **Find Golden Gems:** [Medium](https://medium.com/@dathaze20) · [Substack (NYC rap)](https://abel883550.substack.com) · [YouTube](https://www.youtube.com/@GoldenGemsChannel) · [Pinterest](https://www.pinterest.com/GoldenGemsChannel/) · [Buy Me a Coffee](https://buymeacoffee.com/dathaze20j)
 
+📖 **My book:** [*Psychedelic Pioneers: The True History From Ancient Greece to Today*](https://dathaze.gumroad.com/l/psychedelic-pioneers), 150 illustrated pages (PDF + EPUB).
+
 ---
 
 <h2><img src="profile-art/header-featured.svg" alt="Featured projects"></h2>
