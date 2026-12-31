@@ -11,7 +11,7 @@
   <clipPath id="c"><text class="t" x="78" y="47">How I work</text></clipPath>
 </defs>
 <rect width="620" height="74" rx="12" fill="#05060b"/>
-<text class="n" x="20" y="45">04/</text>
+<text class="n" x="20" y="45">03/</text>
 <text class="t" x="78" y="47" fill="url(#neon)">How I work</text>
 <g clip-path="url(#c)"><rect class="sweep" x="0" y="0" width="120" height="74" fill="url(#sheen)"/></g>
 <rect x="20" y="62" width="520" height="2" rx="1" fill="url(#fadeline)"/>
