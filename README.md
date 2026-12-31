@@ -26,11 +26,17 @@ I am also the writer behind **[Golden Gems](https://medium.com/@dathaze20)** on 
 <h2><img src="profile-art/header-featured.svg" alt="Featured projects"></h2>
 
 ### [My Music](https://github.com/Dathaze20/Music-Player-Tagger)
+
+<p align="center"><img src="profile-art/app-my-music.jpg" width="260" alt="My Music showing the artist list on a phone"></p>
+
 A local-first Android music player that repairs a messy library while you listen. Music pulled in from a downloader arrives with no artist, no year and no cover, so it looks each record up on MusicBrainz, pulls the official artwork from the Cover Art Archive at 1200px, and writes the corrected tags back into the files — without leaving the app or touching a file manager. It also cuts ringtones out of a song on a waveform, plays with synced lyrics, playlists and background playback, and finds and installs its own updates. Built for my own collection of more than 15,000 songs, used on it every day, and maintained across 95 signed releases.
 
 [Download](https://github.com/Dathaze20/Music-Player-Tagger/releases/latest) · [Case study](https://github.com/Dathaze20/Music-Player-Tagger/blob/main/CASE_STUDY.md)
 
 ### [PocketPad](https://github.com/Dathaze20/PocketPad)
+
+<p align="center"><img src="profile-art/app-pocketpad.jpg" width="560" alt="PocketPad controller screen on a phone"></p>
+
 Turns an Android phone into a real Bluetooth HID game controller. The TV or computer pairs with it like a store-bought gamepad, with nothing to install on the receiving device. Includes several controller layouts, movable buttons, a PC Keys mode and USB controller passthrough. Confirmed on a Samsung TV and on Windows 10; other hosts are still being tested.
 
 [Download](https://github.com/Dathaze20/PocketPad/releases/latest) · [Case study](https://github.com/Dathaze20/PocketPad/blob/main/CASE_STUDY.md)
