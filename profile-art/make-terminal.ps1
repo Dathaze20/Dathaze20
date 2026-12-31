@@ -29,7 +29,7 @@ function Get-AppVersion([string]$repo, [string]$fallback) {
   } catch { }
   $fallback
 }
-$vPocket = Get-AppVersion 'PocketPad' '2.8.0'; $vMusic = Get-AppVersion 'Music-Player-Tagger' '1.9.14'; $vWall = Get-AppVersion 'Android-home-screen-widget' '1.0.13'
+$vPocket = Get-AppVersion 'PocketPad' '2.8.0'; $vMusic = Get-AppVersion 'Music-Player-Tagger' '1.9.39'; $vWall = Get-AppVersion 'Android-home-screen-widget' '1.0.13'
 $rows = @(
   @('', "$user@$hostName", 'w'),
   @('OS', 'Android developer, from a Galaxy A17', 'k1'),

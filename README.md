@@ -24,7 +24,7 @@ I am also the writer behind **[Golden Gems](https://medium.com/@dathaze20)** on 
 <h2><img src="profile-art/header-featured.svg" alt="Featured projects"></h2>
 
 ### [My Music](https://github.com/Dathaze20/Music-Player-Tagger)
-A local-first Android music player that helps keep a messy library in order. It uses MusicBrainz and optional Gemini to help identify and correct missing artist, album, year and genre, writes the corrected tags back into the files, and plays everything with lyrics, playlists and background playback. Built for my own collection of more than 15,000 songs and used on it every day.
+A local-first Android music player that repairs a messy library while you listen. Music pulled in from a downloader arrives with no artist, no year and no cover, so it looks each record up on MusicBrainz, pulls the official artwork from the Cover Art Archive at 1200px, and writes the corrected tags back into the files — without leaving the app or touching a file manager. It also cuts ringtones out of a song on a waveform, plays with synced lyrics, playlists and background playback, and finds and installs its own updates. Built for my own collection of more than 15,000 songs, used on it every day, and maintained across 95 signed releases.
 
 [Download](https://github.com/Dathaze20/Music-Player-Tagger/releases/latest) · [Case study](https://github.com/Dathaze20/Music-Player-Tagger/blob/main/CASE_STUDY.md)
 
