@@ -4,9 +4,9 @@
 $heads = [ordered]@{
   'featured' = @('Featured projects', '01')
   'more'     = @('More projects', '02')
-  'writing'  = @('Latest from Golden Gems', '03')
-  'how'      = @('How I work', '04')
-  'tools'    = @('Tools', '05')
+  'how'      = @('How I work', '03')
+  'tools'    = @('Tools', '04')
+  'writing'  = @('Latest from Golden Gems', '05')
 }
 $i = 0
 foreach ($k in $heads.Keys) {
