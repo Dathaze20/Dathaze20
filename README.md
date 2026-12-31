@@ -11,6 +11,8 @@
 
 I build Android apps that solve problems I actually have, then maintain them in public with signed releases, automated tests, in-app updates, and fixes for bugs that real users report.
 
+**My Music alone has more than 95 signed releases, and I use it every day on my own library of over 15,000 songs.**
+
 I develop and maintain them from my Samsung Galaxy A17. Using Claude Code and ChatGPT, I direct AI-assisted development from problem definition through implementation, testing, debugging and release. I check the results through daily use and real-device testing, and I decide what ships. The AI involvement is visible in every repository's history.
 
 I am also the writer behind **[Golden Gems](https://medium.com/@dathaze20)** on Medium, a publishing brand covering investigative stories, cultural history, biography and technology, along with YouTube and podcast work.
@@ -50,6 +52,19 @@ A different photo, GIF or video behind each home screen page, including on Samsu
 
 ---
 
+<h2><img src="profile-art/header-how.svg" alt="How I work"></h2>
+
+- **Start from a real problem.** My main projects began as something I needed myself.
+- **Judge results by using them.** Passing tests is necessary but not enough. I have reverted changes that passed their tests and made the app worse to use.
+- **Say what is verified.** Each project states which devices it has been confirmed on and what has not been tested yet.
+- **Ship carefully.** Signed builds, automated tests in CI, and updates that are checked before they install.
+
+<h2><img src="profile-art/header-tools.svg" alt="Tools"></h2>
+
+Kotlin · Java · JavaScript · TypeScript · React · Python · Jetpack Compose · Capacitor · Android APIs (Bluetooth HID, MediaStore, live wallpapers) · GitHub Actions · JUnit · Vitest · REST APIs · AI-assisted development with Claude Code and ChatGPT
+
+---
+
 <h2><img src="profile-art/header-writing.svg" alt="Latest from Golden Gems"></h2>
 
 <!-- MEDIUM:START -->
@@ -70,19 +85,6 @@ A different photo, GIF or video behind each home screen page, including on Samsu
 <!-- MEDIUM:END -->
 
 <a href="https://medium.com/@dathaze20">More stories on Medium &#8594;</a>
-
----
-
-<h2><img src="profile-art/header-how.svg" alt="How I work"></h2>
-
-- **Start from a real problem.** My main projects began as something I needed myself.
-- **Judge results by using them.** Passing tests is necessary but not enough. I have reverted changes that passed their tests and made the app worse to use.
-- **Say what is verified.** Each project states which devices it has been confirmed on and what has not been tested yet.
-- **Ship carefully.** Signed builds, automated tests in CI, and updates that are checked before they install.
-
-<h2><img src="profile-art/header-tools.svg" alt="Tools"></h2>
-
-Kotlin · Java · JavaScript · TypeScript · React · Python · Jetpack Compose · Capacitor · Android APIs (Bluetooth HID, MediaStore, live wallpapers) · GitHub Actions · JUnit · Vitest · REST APIs · AI-assisted development with Claude Code and ChatGPT
 
 <p align="center">
   <img src="profile-art/snake.svg" width="100%" alt="A neon snake gliding over Abel's GitHub contribution graph">
