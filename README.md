@@ -42,6 +42,9 @@ Turns an Android phone into a real Bluetooth HID game controller. The TV or comp
 [Download](https://github.com/Dathaze20/PocketPad/releases/latest) · [Case study](https://github.com/Dathaze20/PocketPad/blob/main/CASE_STUDY.md)
 
 ### [Page Wallpaper](https://github.com/Dathaze20/Android-home-screen-widget)
+
+<p align="center"><img src="profile-art/app-page-wallpaper.jpg" width="260" alt="Page Wallpaper setup screen on a phone"></p>
+
 A different photo, GIF or video behind each home screen page, including on Samsung One UI, which normally makes that impossible. Includes verified ZIP backups and privately signed releases, and it has been maintained in response to a documented bug report from a Sony Xperia user, on a phone I don't own.
 
 [Download](https://github.com/Dathaze20/Android-home-screen-widget/releases/latest) · [Case study](https://github.com/Dathaze20/Android-home-screen-widget/blob/main/CASE_STUDY.md)
